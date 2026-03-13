@@ -4,8 +4,13 @@ import Navbar from './components/Navbar';
 import { CartProvider } from '@/context/CartContext';
 
 export const metadata: Metadata = {
-  title: 'Indian Nari App | Premium E-Commerce',
-  description: 'Indian Nari App is a premium microservices-based e-commerce platform.',
+  metadataBase: new URL('https://indian-nari-app.vercel.app'),
+  title: {
+    template: '%s | Indian Nari App',
+    default: 'Indian Nari App | Premium Women\'s Fashion',
+  },
+  description: 'Shop the latest premium women\'s apparel, innerwear, and makeup on the Indian Nari App.',
+  keywords: ['indian wear', 'women fashion', 'makeup', 'sarees', 'kurtas', 'innerwear'],
 };
 
 export default function RootLayout({
